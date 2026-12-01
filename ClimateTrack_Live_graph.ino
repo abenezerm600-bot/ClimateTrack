@@ -10,6 +10,8 @@
 #include <LiquidCrystal_I2C.h>
 #include <DHT.h>
 
+
+// Insert your WIFI Credentials
 const char* WIFI_NAME = "YOUR_HOTSPOT_NAME";
 const char* WIFI_PASSWORD = "YOUR_HOTSPOT_PASSWORD";
 

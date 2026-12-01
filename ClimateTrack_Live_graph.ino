@@ -36,6 +36,8 @@ bool fileSystemReady = false;
 bool firstLogWritten = false;
 bool logFull = false;
 
+
+// Creates Live Web Dashboard for ClimateTrack
 const char DASHBOARD[] PROGMEM = R"rawliteral(
 <!doctype html>
 <html lang="en">
